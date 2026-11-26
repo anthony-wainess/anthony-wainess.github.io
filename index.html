@@ -32,7 +32,7 @@
       </section>
 
       <section aria-labelledby="mission-heading">
-        <h2 id="mission-heading">Mission</h2>
+        <h2 id="mission-heading">Executive Summary</h2>
         <p>
           My mission... lorem ipsum dolor sit amet consectetur adipiscing elit vero in mollitia sit quas in adipiscing dolor duis repellendus et aut labore qui occaecat omnis corrupti dolor est et distinctio odio enim temporibus sunt deserunt omnis id et distinctio aliqua consequat facere dignissimos harum at est reprehenderit dolore in sunt voluptate
         </p>
@@ -57,19 +57,11 @@
               <li>Julia</li>
             </ul>
           </article>
-
-          <article class="project-card">
-            <h3>Languages</h3>
-            <ul>
-              <li>Russian (conversational)</li>
-              <li>German (A2)</li>
-            </ul>
-          </article>
         </div>
       </section>
 
       <section aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Selected Projects</h2>
+        <h2 id="projects-heading">Experiences and Projects</h2>
         <div class="grid">
           <article class="project-card">
               <figure>
@@ -85,27 +77,29 @@
             <p>
               Brief description of the challenge, what you contributed, and the result.
             </p>
-            <p><a href="/projects/project1.html">See project details</a></p>
-          </article>
-        
-          <article class="project-card">
-            <figure>
-              <img
-                src="/assets/images/MagneticFieldPic.jpg"
-                alt="Magnetic Field Visualization"
-                width="800"
-                height="450"
-                loading="lazy"
-              />
-            </figure>
-            <h3>Project 2</h3>
-            <p>
-              Brief description of the challenge, what you contributed, and the result.
-            </p>
-            <p><a href="/projects/project2.html">See project details</a></p>
+            <p></p>
+            <details>
+              <summary><a>Project Description</a></summary>
+              <p>
+                This is a brief summary of the project: what was the challenge, what I contributed, how it aligns with NASA, and the result.
+              </p>
+            </details>
           </article>
         </div>
-      </section>      
+      </section>
+      
+      <section aria-labelledby="resume-heading">
+        <h2 id="resume-heading">Resume</h2>
+        <!-- display the resume PDF inline using an iframe -->
+        <iframe
+          src="assets/resume.pdf"
+          title="Resume PDF preview"
+          width="100%"
+          height="700"
+        ></iframe>
+        <p class="centered"><a href="assets/resume.pdf" download>Download the PDF resume</a></p>
+      </section>
+      
     </main>
 
     <footer class="container">
