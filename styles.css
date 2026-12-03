@@ -75,14 +75,6 @@ h2 {
   transform: translateY(-2px);
 }
 
-.project-image-caption {
-  border-top: 1px solid var(--pico-muted-border-color);
-  color: var(--pico-muted-color);
-  font-size: 0.875rem;
-  padding-top: 0.6rem;
-  text-align: center;
-}
-
 .project-detail-section {
   border-left: 2px solid var(--portfolio-accent);
   margin-top: 1.25rem;
