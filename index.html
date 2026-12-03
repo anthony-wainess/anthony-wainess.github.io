@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -22,24 +22,31 @@
         </ul>
       </nav>
     </header>
-    
+
     <main class="container">
       <section class="centered" aria-labelledby="intro-heading">
-        <h1 id="intro-heading">Hi, I'm Anthony Wainess</h1>
+        <h1 id="intro-heading">Hey, I'm Anthony Wainess</h1>
+        <img
+          class="profile-photo"
+          src="/assets/images/profile.jpg"
+          alt="Profile picture"
+          width="140"
+          height="140"
+        />
         <p>
           Welcome to my career portfolio! Here, you can learn more about me, my projects, and physics/maths.
         </p>
       </section>
 
       <section aria-labelledby="mission-heading">
-        <h2 id="mission-heading">Executive Summary</h2>
+        <h2 class="centered" id="mission-heading">Executive Summary</h2>
         <p>
-          I’m an applied physicist who aspires to make positive contributions in aerospace technologies, with a particular interest in areas such as extraplanetary nuclear-power[1,2], propulsion systems design[3], and other space technologies. My interests lie between fundamental Physics and Aerospace Engineering, which means obtaining at least a Bachelor's degree in Physics, something I’m on track to complete by 2029. Graduate education is also ideal for access to valuable tools and experiences doing research. Courses I’ve taken at community college, like mechanics, electromagnetism, and CAD are essential for a strong base of knowledge as a physicist and engineer. I also need technical expertise, which is why I’ve studied and worked on projects involving robotics design and coding. Utilizing these skills helps me model complex systems, from orbital trajectories and moon-landing systems[4], to low-level embedded software for space-bound devices.
+          I’m an applied physicist aspiring to make positive contributions in aerospace technologies, with a particular interest in areas such as extraplanetary nuclear-power <sup><a href="#ref-1">1</a>, <a href="#ref-2">2</a></sup>, propulsion systems design<sup><a href="#ref-3"> 3 </a></sup>, and other advanced space technologies. My academic interests lie between fundamental Physics and Aerospace Engineering, which means obtaining at least a Bachelor's degree in Physics, something I’m on track to complete by 2029, and consistent application of my knowledge into practical applications. Pursuing a graduate education is also ideal for access to valuable tools and experiences, like being mentored in cutting-edge research. Courses I’ve taken at community college, like Calculus I-III, Mechanics, Electromagnetism, and CAD built the foundational knowledge I need as a physicist and engineer. To develop my technical skills, I’ve worked on various robotics and coding projects, some of which will be displayed here. Utilizing these skills helps me model complex systems, from orbital trajectories and moon-landing systems<sup><a href="#ref-4"> 4 </a></sup>, to low-level embedded software for space-bound devices.
         </p>
       </section>
 
       <section aria-labelledby="skills-heading">
-        <h2 id="skills-heading">Technical Skills</h2>
+        <h2 class="centered" id="skills-heading">Technical Skills</h2>
         <ul>
           <li>Programming in Python, C, C++, and Julia</li>
           <li>Orbital trajectory computations</li>
@@ -54,23 +61,24 @@
       </section>
 
       <section aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Experiences and Projects</h2>
+        <h2 class="centered" id="projects-heading">Experiences and Projects</h2>
         <div class="grid">
           <article class="project-card">
-            <figure>
+            <h3 class="centered">University Rover Challenge</h3>
+            <figure class="centered">
               <img
-                src="/assets/images/Perseverance.jpeg"
+                src="/assets/images/p1-mars-rover.jpg"
                 alt="University Rover Challenge"
-                width="800"
-                height="450"
+                width="50%"
+                height="50%"
                 loading="lazy"
               />
+              <figcaption class="project-image-caption">Photograph taken in early development</figcaption>
             </figure>
-            <h3>University Rover Challenge</h3>
             <section class="project-detail-section" aria-labelledby="rover-contributions-heading">
               <h4 id="rover-contributions-heading">Project Contributions and Results</h4>
               <p>
-                Tasked to build a rover that excels in tests provided to mimic Mars conditions.
+                Tasked with building a rover that excels in tests provided to mimic Mars conditions.
               </p>
               <p>
                 Designed and improved mechanical components critical to rover stability and maneuverability.
@@ -96,7 +104,7 @@
       </section>
       
       <section aria-labelledby="resume-heading">
-        <h2 id="resume-heading">Resume</h2>
+        <h2 class="centered" id="resume-heading">Resume</h2>
         <iframe
           src="assets/resume.pdf"
           title="Resume PDF preview"
@@ -107,19 +115,19 @@
       </section>
 
       <section aria-labelledby="references-heading">
-        <h2 id="references-heading">References</h2>
+        <h2 class="centered" id="references-heading">References</h2>
         <ul class="reference-list">
           <li>
-            <a href="https://www.nasa.gov/space-nuclear/">NASA Space Nuclear</a>
+            <a id="ref-1" href="https://www.nasa.gov/space-nuclear/">NASA Space Nuclear</a>
           </li>
           <li>
-            <a href="https://www.nasa.gov/space-technology-mission-directorate/tdm/space-nuclear-propulsion/">NASA Space Nuclear Propulsion</a>
+            <a id="ref-2" href="https://www.nasa.gov/space-technology-mission-directorate/tdm/space-nuclear-propulsion/">NASA Space Nuclear Propulsion</a>
           </li>
           <li>
-            <a href="https://www.nasa.gov/missions/tech-demonstration/nasa-fires-up-powerful-lithium-fed-thruster-for-trips-to-mars/">NASA Lithium-Fed Thruster</a>
+            <a id="ref-3" href="https://www.nasa.gov/missions/tech-demonstration/nasa-fires-up-powerful-lithium-fed-thruster-for-trips-to-mars/">NASA Lithium-Fed Thruster</a>
           </li>
           <li>
-            <a href="https://www.nasa.gov/moonbase/">NASA Moon Base</a>
+            <a id="ref-4" href="https://www.nasa.gov/moonbase/">NASA Moon Base</a>
           </li>
         </ul>
       </section>
